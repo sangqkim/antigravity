@@ -39,14 +39,20 @@ uv pip install --python .venv/bin/python numpy scipy pandas scikit-learn lightgb
 - `outputs/doped_solid_solutions.csv` — 564 delta-calibrated doped compositions
 - `outputs/mlff_validation_results.csv` — CHGNet relaxation, `K0`, and Γ-phonon results (20 structures)
 - `outputs/structures/*.cif` — Relaxed crystal structures (20 CIF files)
-- `outputs/figures/*.png` — 8 summary plots (screening + closed-loop defects & interface mismatch)
+- `outputs/figures/*.png` — 10 summary plots (v1 screening, closed-loop defects/interfaces, and v2 funnel/scorecard/matrix)
 - `outputs/ml_metrics.json` — Full CV metrics across all 7 models
-- `outputs/closed_loop_vacancies.csv`, `outputs/closed_loop_interfaces.csv`, `outputs/closed_loop_results.json` — Closed-loop CHGNet validation (`src/closed_loop_validation.py`)
-- `outputs/reports/gemini_handoff_context.md` — Gemini handoff summary for continuing analysis
+- `outputs/closed_loop_vacancies.csv`, `outputs/closed_loop_interfaces.csv`, `outputs/closed_loop_results.json` — v1 Closed-loop CHGNet validation (`src/closed_loop_validation.py`)
+- `outputs/v2_strict_tier_a_candidates.csv`, `outputs/v2_reasoning_ranking.csv`, `outputs/v2_final_scorecard.csv`, `outputs/v2_closed_loop_results.json` — v2 Full 4-stage closed-loop pipeline outputs (`src/v2_closed_loop.py`)
+- `outputs/reports/gemini_handoff_context.md` — Gemini handoff summary (updated with v2 results)
 - `outputs/reports/dram_highk_dashboard.html` — Standalone interactive dashboard
+- `conversation1.md` — Full session conversation log
 
-## Closed-Loop Top-4 Validation
+## Closed-Loop Validation (v1 & v2)
 
 ```bash
+# v1 Top-4 closed-loop validation
 .venv/bin/python -m src.closed_loop_validation
+
+# v2 Full 4-stage closed-loop pipeline (Radar -> Reasoning Gate -> Precision CHGNet -> Scorecard)
+.venv/bin/python -m src.v2_closed_loop
 ```
