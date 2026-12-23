@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_NbO2F
+_symmetry_space_group_name_H-M   Cc
+_cell_length_a   9.64338972
+_cell_length_b   5.71469970
+_cell_length_c   5.72611767
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.62578573
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   9
+_chemical_formula_structural   NbO2F
+_chemical_formula_sum   'Nb4 O8 F4'
+_cell_volume   256.50023748
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z+1/2'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  4  0.45331919  0.22341153  0.12531757  1
+  O  O1  4  0.22053959  0.26663567  0.91231892  1
+  O  O2  4  0.46181092  0.00168648  0.39643859  1
+  F  F3  4  0.48590530  0.49889952  0.92973294  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Bi2O3
+_symmetry_space_group_name_H-M   P-1
+_cell_length_a   3.53454642
+_cell_length_b   4.51734989
+_cell_length_c   5.77856472
+_cell_angle_alpha   92.93810736
+_cell_angle_beta   107.59571781
+_cell_angle_gamma   90.05660404
+_symmetry_Int_Tables_number   2
+_chemical_formula_structural   Bi2O3
+_chemical_formula_sum   'Bi2 O3'
+_cell_volume   87.81952962
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi0  2  0.35898636  0.30203108  0.22415223  1
+  O  O1  2  0.27713130  0.73680023  0.05551356  1
+  O  O2  1  0.00000000  0.50000000  0.50000000  1

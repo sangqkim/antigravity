@@ -1,0 +1,610 @@
+{
+  "bulk_summary": [
+    {
+      "name": "r-TiO2",
+      "jid": "JVASP-146946",
+      "nat": 12,
+      "e_per_atom_ev": -9.3891,
+      "f_max_ev_a": 0.005,
+      "abc_a": [
+        5.515,
+        5.515,
+        5.515
+      ],
+      "mlff_bulk_k_gpa": 229.5,
+      "min_optical_freq_cm1": -138.5,
+      "phonon_status": "UNSTABLE_SOFT_MODE"
+    },
+    {
+      "name": "Sr2HfO4",
+      "jid": "JVASP-46005",
+      "nat": 7,
+      "e_per_atom_ev": -8.2979,
+      "f_max_ev_a": 0.0236,
+      "abc_a": [
+        4.114,
+        7.048,
+        4.114
+      ]
+    },
+    {
+      "name": "MgTa2O6",
+      "jid": "JVASP-10533",
+      "nat": 18,
+      "e_per_atom_ev": -9.4325,
+      "f_max_ev_a": 0.0241,
+      "abc_a": [
+        4.775,
+        4.775,
+        9.273
+      ],
+      "mlff_bulk_k_gpa": 215.3,
+      "min_optical_freq_cm1": 48.9,
+      "phonon_status": "STABLE"
+    },
+    {
+      "name": "HfTaNO3",
+      "jid": "JVASP-133145",
+      "nat": 12,
+      "e_per_atom_ev": -10.569,
+      "f_max_ev_a": 0.0214,
+      "abc_a": [
+        5.096,
+        5.106,
+        5.347
+      ]
+    },
+    {
+      "name": "RuO2",
+      "jid": "JVASP-149592",
+      "nat": 6,
+      "e_per_atom_ev": -7.8127,
+      "f_max_ev_a": 0.0073,
+      "abc_a": [
+        3.15,
+        4.532,
+        4.533
+      ]
+    },
+    {
+      "name": "MoO2",
+      "jid": "JVASP-177920",
+      "nat": 12,
+      "e_per_atom_ev": -8.854,
+      "f_max_ev_a": 0.02,
+      "abc_a": [
+        4.777,
+        5.738,
+        6.456
+      ]
+    },
+    {
+      "name": "SnO2",
+      "jid": "JVASP-149190",
+      "nat": 6,
+      "e_per_atom_ev": -6.6728,
+      "f_max_ev_a": 0.0232,
+      "abc_a": [
+        3.24,
+        4.827,
+        4.827
+      ]
+    },
+    {
+      "name": "Ru",
+      "jid": "JVASP-14664",
+      "nat": 2,
+      "e_per_atom_ev": -9.1407,
+      "f_max_ev_a": 0.0,
+      "abc_a": [
+        2.734,
+        2.734,
+        4.309
+      ]
+    },
+    {
+      "name": "TiN",
+      "jid": "JVASP-14741",
+      "nat": 2,
+      "e_per_atom_ev": -9.9785,
+      "f_max_ev_a": 0.0,
+      "abc_a": [
+        3.003,
+        3.003,
+        3.003
+      ]
+    },
+    {
+      "name": "Mo",
+      "jid": "JVASP-14610",
+      "nat": 1,
+      "e_per_atom_ev": -10.6962,
+      "f_max_ev_a": 0.0,
+      "abc_a": [
+        2.745,
+        2.745,
+        2.745
+      ]
+    },
+    {
+      "name": "MgO",
+      "jid": "JVASP-116",
+      "nat": 2,
+      "e_per_atom_ev": -6.3139,
+      "f_max_ev_a": 0.0,
+      "abc_a": [
+        3.008,
+        3.008,
+        3.008
+      ]
+    },
+    {
+      "name": "Al2O3",
+      "jid": "JVASP-32",
+      "nat": 10,
+      "e_per_atom_ev": -7.8622,
+      "f_max_ev_a": 0.016,
+      "abc_a": [
+        5.18,
+        5.18,
+        5.18
+      ]
+    }
+  ],
+  "mu_o_ev": {
+    "O2_gas": -4.8186,
+    "RuO2/Ru": -7.1486,
+    "MoO2/Mo": -7.933
+  },
+  "vacancies": [
+    {
+      "material": "r-TiO2",
+      "supercell_nat": 72,
+      "supercell_abc_a": "[9.29, 9.29, 8.92]",
+      "defect": "V_O (Ti3)",
+      "env_label": "Ti3",
+      "specie": "O",
+      "e_host_ev": -676.012,
+      "e_defect_ev": -667.4515,
+      "f_max_ev_a": 0.0294,
+      "local_rmsd_a": 0.0978,
+      "ef_o_rich_ev": 3.742,
+      "ef_ruo2_ru_ev": 1.412,
+      "ef_moo2_mo_ev": 0.628,
+      "raw_e_diff_ev": 8.5605,
+      "elapsed_s": 15.1
+    },
+    {
+      "material": "Sr2HfO4",
+      "supercell_nat": 56,
+      "supercell_abc_a": "[8.23, 8.23, 12.84]",
+      "defect": "V_O (Hf2)",
+      "env_label": "Hf2",
+      "specie": "O",
+      "e_host_ev": -464.6835,
+      "e_defect_ev": -452.4871,
+      "f_max_ev_a": 0.0232,
+      "local_rmsd_a": 0.2322,
+      "ef_o_rich_ev": 7.378,
+      "ef_ruo2_ru_ev": 5.048,
+      "ef_moo2_mo_ev": 4.263,
+      "raw_e_diff_ev": 12.1964,
+      "elapsed_s": 10.3
+    },
+    {
+      "material": "Sr2HfO4",
+      "supercell_nat": 56,
+      "supercell_abc_a": "[8.23, 8.23, 12.84]",
+      "defect": "V_O (Hf1-Sr1)",
+      "env_label": "Hf1-Sr1",
+      "specie": "O",
+      "e_host_ev": -464.6835,
+      "e_defect_ev": -453.138,
+      "f_max_ev_a": 0.0293,
+      "local_rmsd_a": 0.157,
+      "ef_o_rich_ev": 6.727,
+      "ef_ruo2_ru_ev": 4.397,
+      "ef_moo2_mo_ev": 3.613,
+      "raw_e_diff_ev": 11.5455,
+      "elapsed_s": 14.5
+    },
+    {
+      "material": "MgTa2O6",
+      "supercell_nat": 72,
+      "supercell_abc_a": "[9.55, 9.55, 9.27]",
+      "defect": "V_O (Mg1-Ta2)",
+      "env_label": "Mg1-Ta2",
+      "specie": "O",
+      "e_host_ev": -679.1381,
+      "e_defect_ev": -669.6481,
+      "f_max_ev_a": 0.0255,
+      "local_rmsd_a": 0.0995,
+      "ef_o_rich_ev": 4.671,
+      "ef_ruo2_ru_ev": 2.341,
+      "ef_moo2_mo_ev": 1.557,
+      "raw_e_diff_ev": 9.49,
+      "elapsed_s": 9.7
+    },
+    {
+      "material": "HfTaNO3",
+      "supercell_nat": 48,
+      "supercell_abc_a": "[10.19, 10.21, 5.35]",
+      "defect": "V_O (Hf1-Ta2)",
+      "env_label": "Hf1-Ta2",
+      "specie": "O",
+      "e_host_ev": -507.3098,
+      "e_defect_ev": -496.703,
+      "f_max_ev_a": 0.0255,
+      "local_rmsd_a": 0.0909,
+      "ef_o_rich_ev": 5.788,
+      "ef_ruo2_ru_ev": 3.458,
+      "ef_moo2_mo_ev": 2.674,
+      "raw_e_diff_ev": 10.6068,
+      "elapsed_s": 7.4
+    },
+    {
+      "material": "HfTaNO3",
+      "supercell_nat": 48,
+      "supercell_abc_a": "[10.19, 10.21, 5.35]",
+      "defect": "V_O (Hf2-Ta1)",
+      "env_label": "Hf2-Ta1",
+      "specie": "O",
+      "e_host_ev": -507.3098,
+      "e_defect_ev": -496.8248,
+      "f_max_ev_a": 0.0296,
+      "local_rmsd_a": 0.1027,
+      "ef_o_rich_ev": 5.666,
+      "ef_ruo2_ru_ev": 3.336,
+      "ef_moo2_mo_ev": 2.552,
+      "raw_e_diff_ev": 10.485,
+      "elapsed_s": 6.6
+    },
+    {
+      "material": "HfTaNO3",
+      "supercell_nat": 48,
+      "supercell_abc_a": "[10.19, 10.21, 5.35]",
+      "defect": "V_N (N:Hf2-Ta2)",
+      "env_label": "N:Hf2-Ta2",
+      "specie": "N",
+      "e_host_ev": -507.3098,
+      "e_defect_ev": -495.5303,
+      "f_max_ev_a": 0.0259,
+      "local_rmsd_a": 0.1274,
+      "ef_o_rich_ev": null,
+      "ef_ruo2_ru_ev": null,
+      "ef_moo2_mo_ev": null,
+      "raw_e_diff_ev": 11.7795,
+      "elapsed_s": 8.3
+    }
+  ],
+  "mg_vs_al_compensation": {
+    "supercell": "r-TiO2 2x2x3 (Ti24O48, 72 atoms)",
+    "dopant_conc_mg_at_pct": 4.17,
+    "dopant_conc_al_at_pct": 8.33,
+    "ref_energies_ev_fu": {
+      "TiO2": -28.1672,
+      "MgO": -12.6278,
+      "Al2O3": -39.3108
+    },
+    "undoped_ti_o_bond_a": 1.977,
+    "binding_energy_mg_ev": 0.058,
+    "binding_energy_al_ev": -0.037,
+    "cases": [
+      {
+        "label": "Mg: [Mg_Ti'' + V_O..]_NN",
+        "group": "Mg",
+        "n_dopants": 1,
+        "e_supercell_ev": -659.7468,
+        "e_rxn_per_vo_ev": 0.726,
+        "e_rxn_per_dopant_ev": 0.726,
+        "mean_dopant_o_bond_a": 2.026,
+        "local_rmsd_a": 0.0971,
+        "f_max_ev_a": 0.0256,
+        "elapsed_s": 15.4
+      },
+      {
+        "label": "Mg: [Mg_Ti'' + V_O..]_far",
+        "group": "Mg",
+        "n_dopants": 1,
+        "e_supercell_ev": -659.6887,
+        "e_rxn_per_vo_ev": 0.784,
+        "e_rxn_per_dopant_ev": 0.784,
+        "mean_dopant_o_bond_a": 2.071,
+        "local_rmsd_a": 0.1003,
+        "f_max_ev_a": 0.0272,
+        "elapsed_s": 10.4
+      },
+      {
+        "label": "Al: [2Al_Ti' + V_O..]_NN",
+        "group": "Al",
+        "n_dopants": 2,
+        "e_supercell_ev": -657.7547,
+        "e_rxn_per_vo_ev": 1.234,
+        "e_rxn_per_dopant_ev": 0.617,
+        "mean_dopant_o_bond_a": 1.891,
+        "local_rmsd_a": 0.1171,
+        "f_max_ev_a": 0.0229,
+        "elapsed_s": 17.9
+      },
+      {
+        "label": "Al: [2Al_Ti' + V_O..]_far",
+        "group": "Al",
+        "n_dopants": 2,
+        "e_supercell_ev": -657.7915,
+        "e_rxn_per_vo_ev": 1.197,
+        "e_rxn_per_dopant_ev": 0.598,
+        "mean_dopant_o_bond_a": 1.917,
+        "local_rmsd_a": 0.1086,
+        "f_max_ev_a": 0.025,
+        "elapsed_s": 36.0
+      }
+    ]
+  },
+  "interfaces": [
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "MoO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(110)",
+      "mean_strain_pct": 0.44,
+      "max_strain_pct": 0.44,
+      "angle_err_deg": 2.41,
+      "csl_area_a2": 86.3,
+      "epitaxy_score": 2.94
+    },
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "RuO2",
+      "film_hkl": "(100)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 1.65,
+      "max_strain_pct": 1.73,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 82.9,
+      "epitaxy_score": 2.97
+    },
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "SnO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 1.66,
+      "max_strain_pct": 1.97,
+      "angle_err_deg": 0.12,
+      "csl_area_a2": 64.7,
+      "epitaxy_score": 3.0
+    },
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "Ru",
+      "film_hkl": "(001)",
+      "sub_hkl": "(001)",
+      "mean_strain_pct": 1.92,
+      "max_strain_pct": 1.94,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 64.7,
+      "epitaxy_score": 2.91
+    },
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "TiN",
+      "film_hkl": "(110)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.79,
+      "max_strain_pct": 0.98,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 97.7,
+      "epitaxy_score": 2.44
+    },
+    {
+      "dielectric": "r-TiO2",
+      "electrode": "Mo",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.52,
+      "max_strain_pct": 0.52,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 172.5,
+      "epitaxy_score": 3.11
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "MoO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(110)",
+      "mean_strain_pct": 1.39,
+      "max_strain_pct": 1.39,
+      "angle_err_deg": 2.41,
+      "csl_area_a2": 84.6,
+      "epitaxy_score": 3.87
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "RuO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 2.07,
+      "max_strain_pct": 2.67,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 84.6,
+      "epitaxy_score": 3.94
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "SnO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.13,
+      "max_strain_pct": 0.19,
+      "angle_err_deg": 0.36,
+      "csl_area_a2": 203.1,
+      "epitaxy_score": 3.42
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "Ru",
+      "film_hkl": "(100)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.49,
+      "max_strain_pct": 0.68,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 105.6,
+      "epitaxy_score": 2.27
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "TiN",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.34,
+      "max_strain_pct": 0.34,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 152.3,
+      "epitaxy_score": 2.62
+    },
+    {
+      "dielectric": "Sr2HfO4",
+      "electrode": "Mo",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.44,
+      "max_strain_pct": 0.44,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 169.2,
+      "epitaxy_score": 2.98
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "MoO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.83,
+      "max_strain_pct": 1.38,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 45.6,
+      "epitaxy_score": 2.06
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "RuO2",
+      "film_hkl": "(100)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 1.68,
+      "max_strain_pct": 2.3,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 88.6,
+      "epitaxy_score": 3.63
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "SnO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 1.41,
+      "max_strain_pct": 1.75,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 45.6,
+      "epitaxy_score": 2.43
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "Ru",
+      "film_hkl": "(001)",
+      "sub_hkl": "(001)",
+      "mean_strain_pct": 0.52,
+      "max_strain_pct": 0.83,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 91.2,
+      "epitaxy_score": 2.2
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "TiN",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.56,
+      "max_strain_pct": 0.56,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 45.6,
+      "epitaxy_score": 1.24
+    },
+    {
+      "dielectric": "MgTa2O6",
+      "electrode": "Mo",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.45,
+      "max_strain_pct": 0.45,
+      "angle_err_deg": 0.0,
+      "csl_area_a2": 91.2,
+      "epitaxy_score": 1.82
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "MoO2",
+      "film_hkl": "(100)",
+      "sub_hkl": "(110)",
+      "mean_strain_pct": 1.27,
+      "max_strain_pct": 1.44,
+      "angle_err_deg": 0.82,
+      "csl_area_a2": 109.0,
+      "epitaxy_score": 3.49
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "RuO2",
+      "film_hkl": "(010)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 2.85,
+      "max_strain_pct": 3.13,
+      "angle_err_deg": 0.03,
+      "csl_area_a2": 53.9,
+      "epitaxy_score": 3.95
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "SnO2",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.1,
+      "max_strain_pct": 0.11,
+      "angle_err_deg": 0.27,
+      "csl_area_a2": 156.1,
+      "epitaxy_score": 2.58
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "Ru",
+      "film_hkl": "(100)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.44,
+      "max_strain_pct": 0.74,
+      "angle_err_deg": 0.17,
+      "csl_area_a2": 81.8,
+      "epitaxy_score": 2.05
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "TiN",
+      "film_hkl": "(010)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.94,
+      "max_strain_pct": 0.98,
+      "angle_err_deg": 0.82,
+      "csl_area_a2": 80.9,
+      "epitaxy_score": 2.6
+    },
+    {
+      "dielectric": "HfTaNO3",
+      "electrode": "Mo",
+      "film_hkl": "(001)",
+      "sub_hkl": "(100)",
+      "mean_strain_pct": 0.18,
+      "max_strain_pct": 0.24,
+      "angle_err_deg": 0.09,
+      "csl_area_a2": 130.1,
+      "epitaxy_score": 2.23
+    }
+  ],
+  "total_elapsed_s": 250.7
+}

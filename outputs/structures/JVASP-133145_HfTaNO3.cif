@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_HfTaNO3
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   5.10567430
+_cell_length_b   5.09769513
+_cell_length_c   5.34678614
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   99.20963512
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   HfTaNO3
+_chemical_formula_sum   'Hf2 Ta2 N2 O6'
+_cell_volume   137.36783448
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  2  0.22185166  0.96314847  0.54122357  1
+  Ta  Ta1  2  0.20996326  0.55284831  0.03684197  1
+  N  N2  2  0.05121604  0.26319414  0.79719760  1
+  O  O3  2  0.05632042  0.25383702  0.27982749  1
+  O  O4  2  0.42615580  0.66204950  0.39328387  1
+  O  O5  2  0.43470473  0.80582280  0.89434065  1

@@ -1,0 +1,16 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Large downloadable public DB archives and processed caches
+data/raw/
+data/processed/
+
+# Large trained model binaries (reproducible via `python run_pipeline.py --stage train`)
+models/
+
+# OS / editor artifacts
+.DS_Store
+*.log
