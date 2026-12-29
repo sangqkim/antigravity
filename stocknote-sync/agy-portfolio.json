@@ -1,0 +1,109 @@
+{
+  "app": "stocknote",
+  "v": 1,
+  "exportedAt": "2026-12-29T15:19:17.587106+00:00",
+  "meta": {
+    "source": "Antigravity 8-Agent Investment Workflow",
+    "recommendationId": "REC-20261226-043528-951297",
+    "workflowVersion": "1.0.0",
+    "asOf": "2026-12-26",
+    "actionStatus": "HOLD",
+    "headline": "전략 유지 (주식 62% : 방어 38%) · 분할 리밸런싱",
+    "forecast": {
+      "short1yPct": 8.56,
+      "long5yCagrPct": 8.08,
+      "annualVolPct": 11.4,
+      "bearMddPct": -15.24
+    }
+  },
+  "watch": [],
+  "assets": [],
+  "ports": [
+    {
+      "id": "agy_balanced_62_38",
+      "name": "AGY 8-Agent 절세균형(62/38)",
+      "base": "KRW",
+      "rebalance": "monthly",
+      "bench": [
+        "^GSPC",
+        "^KS11"
+      ],
+      "compare": true,
+      "holdings": [
+        {
+          "symbol": "VOO",
+          "weight": 13.7
+        },
+        {
+          "symbol": "114260.KS",
+          "weight": 11.4
+        },
+        {
+          "symbol": "005930.KS",
+          "weight": 8.7
+        },
+        {
+          "symbol": "SCHD",
+          "weight": 8.4
+        },
+        {
+          "symbol": "GLDM",
+          "weight": 8.4
+        },
+        {
+          "symbol": "RSP",
+          "weight": 6.8
+        },
+        {
+          "symbol": "BRK-B",
+          "weight": 6.1
+        },
+        {
+          "symbol": "459580.KS",
+          "weight": 5.7
+        },
+        {
+          "symbol": "VGIT",
+          "weight": 4.9
+        },
+        {
+          "symbol": "SCHP",
+          "weight": 4.9
+        },
+        {
+          "symbol": "XLU",
+          "weight": 4.3
+        },
+        {
+          "symbol": "IBB",
+          "weight": 3.4
+        },
+        {
+          "symbol": "GOOGL",
+          "weight": 3.4
+        },
+        {
+          "symbol": "SGOV",
+          "weight": 2.7
+        },
+        {
+          "symbol": "CEG",
+          "weight": 1.9
+        },
+        {
+          "symbol": "000660.KS",
+          "weight": 1.9
+        },
+        {
+          "symbol": "058470.KQ",
+          "weight": 1.9
+        },
+        {
+          "symbol": "088980.KS",
+          "weight": 1.5
+        }
+      ],
+      "note": "[Antigravity 8-Agent v1.0.0 | 기준일 2026-12-26 | 상태: HOLD]\n• 요약: 전략 유지 (주식 62% : 방어 38%) · 분할 리밸런싱\n• 기대 성과(Base): 1년 +8.56% / 5년 CAGR +8.08% / 연 변동성 11.40% / Bear MDD -15.24%\n• 구조: 주식 62%(미국 코어·배당·AI전력·바이오 + 한국 코어) / 채권·금·유동성 38%\n• 차트 대용 매핑: 114260.KS=저쿠폰 국고채(3~5년) / GLDM=KRX 금현물 / 459580.KS=원화 예금·CMA / XLU=미국 전력+국내 AI전력기기 / 088980.KS=맥쿼리+국내 고배당\n• 핵심 감시 트리거:\n  - 2027년 1월 FOMC 추가 금리인상 여부 및 미국 근원 PCE(현재 3.4%) 3.0% 하회 확인\n  - 미 10년물 국채금리 5.2% 돌파 여부(장기 성장주 밸류에이션·금 가격 압박 분기점)\n  - USD/JPY 155엔 하향 돌파 및 BOJ 1.75% 추가 인상 시 엔 캐리 트레이드 청산 발작 모니터링\n  - AI 네오클라우드·사모신용(Private Credit) 연체율 및 미국 대중 반도체 수출통제 추가 입법"
+    }
+  ]
+}
